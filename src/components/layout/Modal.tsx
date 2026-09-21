@@ -57,7 +57,7 @@ export const Modal: React.FC<ModalProps> = ({ event, onClose }) => {
               alt={event.title}
               className="w-full h-full object-cover"
             />
-            <span className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-600 text-white shadow-lg">
+            <span className="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-royal-700 text-white shadow-lg">
               <Tag className="w-3.5 h-3.5" />
               {event.category}
             </span>
@@ -73,13 +73,13 @@ export const Modal: React.FC<ModalProps> = ({ event, onClose }) => {
               <div className="flex flex-wrap gap-4 text-xs font-medium text-slate-500 dark:text-slate-400 mb-4 pb-4 border-b border-slate-100 dark:border-slate-800">
                 {event.date && (
                   <span className="flex items-center gap-1">
-                    <Calendar className="w-4 h-4 text-brand-500" />
+                    <Calendar className="w-4 h-4 text-royal-600" />
                     {event.date}
                   </span>
                 )}
                 {event.location && (
                   <span className="flex items-center gap-1">
-                    <MapPin className="w-4 h-4 text-brand-500" />
+                    <MapPin className="w-4 h-4 text-royal-600" />
                     {event.location}
                   </span>
                 )}
@@ -94,7 +94,7 @@ export const Modal: React.FC<ModalProps> = ({ event, onClose }) => {
               <a
                 href="#contacto"
                 onClick={onClose}
-                className="w-full sm:w-auto text-center px-6 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 text-white font-medium text-sm shadow-md hover:shadow-brand-500/20 hover:scale-[1.02] transition-all"
+                className="w-full sm:w-auto text-center px-6 py-2.5 rounded-xl bg-gradient-to-r from-royal-700 to-indigo-700 text-white font-medium text-sm shadow-md hover:shadow-royal-500/20 hover:scale-[1.02] transition-all"
               >
                 Organizar Evento Similar
               </a>
